@@ -1,7 +1,7 @@
 // Service worker de la variante collab : rouvre la page hors ligne. Aucun import (fichier servi tel quel).
 // Au build collab, scripts/build.js remplace le jeton de version par l'empreinte du HTML construit.
 // Il ne répond qu'aux navigations vers la page elle-même ; tout le reste (Supabase, Are.na, images) passe sans lui.
-const VERSION = '437731fb5ec2';
+const VERSION = '4bd941425faf';
 const PREFIX = 'shootprep-';
 const CACHE = PREFIX + VERSION;
 const NETWORK_DELAY = 3000; // au-delà, la copie gardée répond
